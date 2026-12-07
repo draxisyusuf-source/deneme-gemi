@@ -23,7 +23,7 @@ import websockets
 
 import teshis as t   # bölgeler, sayaç, mesaj işleme ve mail gönderme yardımcıları
 
-TOKEN = os.getenv("OPENWATERS_TOKEN")
+TOKEN = (os.getenv("OPENWATERS_TOKEN") or "").strip() or None   # yapıştırırken kalan boşluk/satır sonunu temizle
 URL = os.getenv("AIS_URL", "wss://ais.openwaters.io/v0/stream")
 SURE = int(os.getenv("TESHIS_SURESI", "240"))            # sn
 KONTROL = os.getenv("KONTROL", "1") == "1"                # Rotterdam kontrol kutusu
