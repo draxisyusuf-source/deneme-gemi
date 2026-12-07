@@ -1,6 +1,7 @@
-name: AIS Teşhis Testi
+name: Open Waters Teşhis Testi
 
-# Sadece elle çalıştırılır (Actions > AIS Teşhis Testi > Run workflow). ~3 dk kota harcar.
+# Sadece elle çalıştırılır (Actions > Open Waters Teşhis Testi > Run workflow). ~5 dk sürer.
+# Gerekli secret: OPENWATERS_TOKEN (openwaters.io/ais/token adresinden ücretsiz kişisel token)
 on:
   workflow_dispatch:
 
@@ -14,7 +15,7 @@ concurrency:
 jobs:
   teshis:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -28,12 +29,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Teşhis Scriptini Çalıştır
+      - name: Open Waters Teşhis Scriptini Çalıştır
         env:
-          AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
+          OPENWATERS_TOKEN: ${{ secrets.OPENWATERS_TOKEN }}
           GONDEREN_MAIL: ${{ secrets.EMAIL_USER }}
           SIFRE: ${{ secrets.EMAIL_PASSWORD }}
           HATA_ALICI_MAIL: ${{ secrets.EMAIL_HATA_TO }}   # rapor sadece yöneticiye gider
-          TESHIS_SURESI: '150'    # sn
-        run: python teshis.py
-      
+          TESHIS_SURESI: '240'    # sn
+          KONTROL: '1'            # 1 = Rotterdam kontrol kutusu açık
+        run: python teshis_ow.py
