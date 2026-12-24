@@ -1,8 +1,19 @@
 {
- "ardisik_basarisiz": 1,
- "bekleyen_mailler": [],
+ "ardisik_basarisiz": 2,
+ "bekleyen_mailler": [
+  {
+   "govde": "Üst üste 2 tarama AISStream bağlantısı kurulamadığı / hata alındığı için başarısız oldu.\nBu süre içinde gemi giriş/çıkışları takip EDİLEMİYOR olabilir.\n\n- İlk hata       : 24-12-2026 03:12:15\n- Şu an          : 24-12-2026 11:43:35\n\nKontrol et: GitHub → Actions → son çalışmanın log'u. Olası sebepler: AISStream API anahtarı, AISStream kesintisi, ağ sorunu.\nSistem düzelince ayrıca bilgi maili gelecek.",
+   "hedef": "yonetici",
+   "konu": "⚠️ İGA Gemi Takip Ajanı: SİSTEM HATASI"
+  },
+  {
+   "govde": "Gemi takip sistemi geçici olarak teknik bakıma alınmıştır.\nBu süre içinde gemi giriş/çıkış bildirimleri gelmeyebilir.\n\n- Bildirim zamanı : 24-12-2026 11:43:35\n\nÇalışmalar tamamlandığında ayrıca bilgilendirileceksiniz.",
+   "hedef": "gemi",
+   "konu": "🛠️ İGA Gemi Takip Sistemi: Teknik bakım"
+  }
+ ],
  "gemiler": {},
  "hata_baslangic_ts": 1798071135.8784442,
- "hata_maili_gonderildi": false,
+ "hata_maili_gonderildi": true,
  "kurulu_surum": "v7|mail2=cikis|aralik=120|dinleme=240|kacirma=2|hata=2|sadece-tanker>=100m"
 }
