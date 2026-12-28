@@ -1,5 +1,5 @@
 {
- "ardisik_basarisiz": 16,
+ "ardisik_basarisiz": 17,
  "bekleyen_mailler": [
   {
    "govde": "Üst üste 2 tarama AISStream bağlantısı kurulamadığı / hata alındığı için başarısız oldu.\nBu süre içinde gemi giriş/çıkışları takip EDİLEMİYOR olabilir.\n\n- İlk hata       : 24-12-2026 03:12:15\n- Şu an          : 24-12-2026 11:43:35\n\nKontrol et: GitHub → Actions → son çalışmanın log'u. Olası sebepler: AISStream API anahtarı, AISStream kesintisi, ağ sorunu.\nSistem düzelince ayrıca bilgi maili gelecek.",
